@@ -1,0 +1,62 @@
+body{
+    background-color: rgb(245, 104, 53);
+}
+
+#head{
+    color: darkslategray;
+    text-align: center;
+    
+}
+
+hr{
+    margin: 0px 250px 0px 250px;
+    
+}
+
+p{
+    align-content: center;
+    margin-left: 300px;
+}
+
+.one{
+    height: 150px;
+}
+
+.two{
+    height: 150px;
+}
+
+.three{
+    height: 150px;
+}
+
+.four{
+    height: 150px;
+}
+ 
+
+.five{
+    width: 85px;
+    height: 150px;
+    
+} 
+
+.six{
+    width: 85px;
+    height:150px;
+} 
+
+#para{
+    text-align: center;
+    margin-right: 300px;
+}
+
+h1{
+    color: rgb(211, 44, 72);
+    text-align: center;
+}
+
+
+
+
+
